@@ -27,7 +27,7 @@
 
 ## 监控对象管理
 
-* [新增/修改监控对象(可直接绑定定位设备)](APIs-%23-ASSET-SaveOrUpdate)
+* [新增/修改监控对象(可直接绑定/更换绑定定位设备)](APIs-%23-ASSET-SaveOrUpdate)
 * [分页查询监控对象](APIs-%23-ASSET-Qeury)
 * [按ID查询监控对象](APIs-%23-ASSET-Get)
 * [删除查询监控对象](APIs-%23-ASSET-Delete)
