@@ -8,8 +8,8 @@
 
 # 数据模型定义
 
-* [定位设备对象](Model-#-DEV-Device)
-* [监控对象](Model-#-ASSET-Asset)
+* [定位设备对象](Model-%23-DEV-Device)
+* [监控对象](Model-%23-ASSET-Asset)
 
 # APIs
 
