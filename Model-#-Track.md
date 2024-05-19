@@ -38,4 +38,4 @@
 |track.t|timestamp(3)|轨迹时刻|
 |track.c|string|坐标, 有多种格式, 参考[坐标](Model-%23-Coordinate)|
 |track.v|number|航速, 单位: m/s|
-|track.d|number|航向, 于正北的顺时针夹角, 例如正东为90.000|
+|track.d|number|航向, 与正北的顺时针夹角, 例如正东为90.000|
