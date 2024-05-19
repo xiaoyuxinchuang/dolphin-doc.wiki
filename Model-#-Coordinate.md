@@ -7,7 +7,7 @@
 接口传输时, 坐标数据统一以坐标表达式的方式传输, 表达式的基本格式为
 
 ```
-{type}coordinare
+{type}coordinate-express
 ```
 
 例如
