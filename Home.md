@@ -6,6 +6,11 @@
 
 在请求头中包含```Accept-Language:zh-cn```即可实现国际化, 可接受的语言代码有```zh-cn```, ```en-us```
 
+# 数据模型定义
+
+* [定位设备对象](Model-#-DEV-Device)
+* [监控对象](Model-#-ASSET-Asset)
+
 # APIs
 
 ## 用户中心

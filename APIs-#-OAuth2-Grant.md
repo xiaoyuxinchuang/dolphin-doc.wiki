@@ -2,7 +2,7 @@
 
 ### Url
 
-```
+```http
 POST https://uc.dolpin.xiaoyunxinchuang.com/oauth2/token
 ```
 
@@ -11,7 +11,7 @@ POST https://uc.dolpin.xiaoyunxinchuang.com/oauth2/token
 Client Basic Auth, 在```Authorization```头传入验证信息, 验证信息格式: ```Basic Base64({clientId}:{clientSecret})```
 
 例如
-```
+```http
 Authorization: Basic ZGVmYXVsdDoxMjM=
 ```
 

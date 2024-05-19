@@ -14,7 +14,7 @@ application/x-www-form-urlencoded or multipart/form-data
 
 |参数名|类型|说明|是否必填|默认值|
 |---|---|---|---|---|
-|assetId|number||待绑定设备的监控对象ID|是|无|
+|assetId|number|待绑定设备的监控对象ID|是|无|
 |deviceId|number|待绑定的设备ID|是|无|
 
 ## Response
@@ -26,3 +26,5 @@ application/x-www-form-urlencoded or multipart/form-data
     "model": "A123456"
 }
 ```
+
+参考: [定位设备对象](Model-#-DEV-Device)
