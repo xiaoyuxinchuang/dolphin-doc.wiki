@@ -1,4 +1,4 @@
-> <b>【注意】</b>客户端应通过[获取Token](APIs-%23-OAuth2-Grant)接口的调用时间 + ```expires_in```来自行计算Token过期时间, 所以通常情况下不应使用此接口.
+> **【注意】** 客户端应通过[获取Token](APIs-%23-OAuth2-Grant)接口的调用时间 + ```expires_in```来自行计算Token过期时间, 所以通常情况下【不应使用此接口】
 
 ## Request
 
