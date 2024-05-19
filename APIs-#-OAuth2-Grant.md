@@ -60,4 +60,4 @@ application/x-www-form-urlencoded or multipart/form-data
 
 * 未注册的用户使用短信验证码申请token时, 如系统开启手机一键注册功能, 则会自动注册新用户并颁发token.
 * ```AccessToken```的有效期很短, 目前设置为5分钟; ```RefreshToken```的有效期很长, 目前设置为7天. 所以每次使用```AccessToken```前都应检查```AccessToken```有效期, 若已过期或剩余有效时间小于1分钟, 则应及时续期.
-* 更多说明请参考[RFC6749 Section-4Obtaining Authorization](https://datatracker.ietf.org/doc/html/rfc6749#section-4)
+* 更多说明请参考[RFC6749 Section-4 Obtaining Authorization](https://datatracker.ietf.org/doc/html/rfc6749#section-4)
