@@ -49,8 +49,8 @@ public interface GeoCoordinate extends Coordinate {
 
 ```java
 public String getCoordinate() {
-        return l.toString() + ',' + b.toString() + (h == null ? "" : ',' + h.toString());
-    }
+    return l.toString() + ',' + b.toString() + (h == null ? "" : ',' + h.toString());
+}
 ```
 
 系统支持的大地坐标系类型:
