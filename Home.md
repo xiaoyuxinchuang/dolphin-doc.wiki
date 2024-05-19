@@ -13,10 +13,13 @@
 
 # APIs
 
+## OAuth 2.0
+
+* [获取Token(支持一键注册)](APIs-%23-OAuth2-Grant)
+* [检查Token](APIs-%23-OAuth2-Introspect)
+
 ## 用户中心
 
-* [获取Token(登录, 持一键注册)](APIs-%23-OAuth2-Grant)
-* [检查Token](APIs-%23-OAuth2-Introspect)
 * [用户注册](APIs-%23-UC-Sign-Up)
 * [获取短信验证码](APIs-%23-UC-SMS-Code-Get)
 * [获取用户权限列表](APIs-%23-UC-Authority-Get)
