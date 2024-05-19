@@ -6,7 +6,7 @@
 GET https://api.dolpin.xiaoyunxinchuang.com/asset/track?assetId=1[ &accpetType=GCJ02 ][ &after=1716046604171 | &before=1716046604171 ][ &limit=1000 ]
 ```
 
-```http
+```
 WS https://api.dolpin.xiaoyunxinchuang.com/ws/asset/track?assetId=1[ &accpetType=GCJ02 ][ &after=1716046604171 ][ &limit=1000 ]
 ```
 
