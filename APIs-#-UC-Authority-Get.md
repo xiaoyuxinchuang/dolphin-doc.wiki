@@ -11,7 +11,7 @@ GET https://uc.dolpin.xiaoyunxinchuang.com/user/authority
 ```json
 [
     {
-        "authority": "ASSERT_RW",
+        "authority": "ASSET_RW",
         "name": "监控对象读写权限",
         "description": "可以新增, 修改和删除监控对象"
     },
