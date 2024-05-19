@@ -13,7 +13,7 @@ WS https://api.dolpin.xiaoyunxinchuang.com/ws/asset/track?assetId=1[ &accpetType
 |参数名|类型|说明|是否必填|默认值|
 |---|---|---|---|---|
 |assetId|string|监控对象ID|是|无|
-|accpetType|enum|要查询的轨迹类型, 即坐标类型, 参考[坐标对象](Model-%23-Coordinate)|否|GCJ02|
+|accpetType|enum|要查询的轨迹类型, 即坐标类型, 参考[坐标](Model-%23-Coordinate)|否|GCJ02|
 |after|timestamp(3)|时间戳, 用于返回指定时刻(不含)之后的轨迹, 不可与```before```共存|否|无|
 |before|timestamp(3)|时间戳, 用于返回指定时刻(不含)之前的轨迹, 不可与```after```共存|否|无|
 |limit|number|用于限制返回的数据量|否|1000|

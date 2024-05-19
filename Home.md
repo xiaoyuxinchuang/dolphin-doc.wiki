@@ -11,7 +11,7 @@
 * [定位设备对象](Model-%23-DEV-Device)
 * [监控对象](Model-%23-ASSET-Asset)
 * [轨迹对象](Model-%23-Track)
-* [坐标对象](Model-%23-Coordinate)
+* [坐标](Model-%23-Coordinate)
 
 # APIs
 
