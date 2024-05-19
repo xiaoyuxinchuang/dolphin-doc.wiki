@@ -25,4 +25,4 @@ GET https://api.dolpin.xiaoyunxinchuang.com/device?deviceId=1
 }
 ```
 
-参考: [定位设备对象](Model-#-DEV-Device)
+参考: [定位设备对象](Model-%23-DEV-Device)

@@ -16,7 +16,7 @@ POST https://api.dolpin.xiaoyunxinchuang.com/device/register
 }
 ```
 
-参考: [定位设备对象](Model-#-DEV-Device)
+参考: [定位设备对象](Model-%23-DEV-Device)
 
 ## Response
 
@@ -33,4 +33,4 @@ POST https://api.dolpin.xiaoyunxinchuang.com/device/register
 }
 ```
 
-参考: [定位设备对象](Model-#-DEV-Device)
+参考: [定位设备对象](Model-%23-DEV-Device)

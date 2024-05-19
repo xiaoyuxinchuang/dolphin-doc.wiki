@@ -33,4 +33,4 @@ GET https://api.dolpin.xiaoyunxinchuang.com/device/query?pageNum=0&pageSize=10[&
 }
 ```
 
-参考: [定位设备对象](Model-#-DEV-Device)
+参考: [定位设备对象](Model-%23-DEV-Device)
