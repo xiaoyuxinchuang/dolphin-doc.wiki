@@ -8,9 +8,30 @@
 
 # APIs
 
-## User Center
+## 用户中心
 
-* [获取短信验证码](APIs-%23-Get-SMS-Code)
-* [用户注册](APIs-%23-Sign-Up)
 * [获取Token(登录, 持一键注册)](APIs-%23-OAuth2-Grant)
 * [检查Token](APIs-%23-OAuth2-Introspect)
+* [用户注册](APIs-%23-UC-Sign-Up)
+* [获取短信验证码](APIs-%23-UC-SMS-Code-Get)
+* [获取用户权限列表](APIs-%23-UC-Authority-Get)
+
+## 定位设备管理
+
+* [新增定位设备](APIs-%23-DEV-Register)
+* [删除定位设备](APIs-%23-DEV-Unregister)
+* [分页查询定位设备](APIs-%23-DEV-Qeury)
+* [按ID查询定位设备](APIs-%23-DEV-Get)
+* [按ID获取位设备当前定位信息](APIs-%23-DEV-Coordinate)
+* [按ID获取位设备活动轨迹(支持WebSocket)](APIs-%23-DEV-Track)
+
+## 监控对象管理
+
+* [新增/修改监控对象(可直接绑定定位设备)](APIs-%23-ASSET-SaveOrUpdate)
+* [分页查询监控对象](APIs-%23-ASSET-Qeury)
+* [按ID查询监控对象](APIs-%23-ASSET-Get)
+* [删除查询监控对象](APIs-%23-ASSET-Delete)
+* [绑定/更换绑定定位设备](APIs-%23-ASSET-BindDevice)
+* [解绑定位设备](APIs-%23-ASSET-UnbindDevice)
+* [按ID获取监控对象当前定位信息](APIs-%23-ASSET-Coordinate)
+* [按ID获取监控对象活动轨迹(支持WebSocket)](APIs-%23-ASSET-Track)
