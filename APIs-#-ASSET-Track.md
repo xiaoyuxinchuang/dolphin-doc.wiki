@@ -20,6 +20,7 @@ WS https://api.dolpin.xiaoyunxinchuang.com/ws/asset/track?assetId=1[ &accpetType
 
 * GET模式时,  若```before```和```after```都不传值则使用```before```模式, 查询当前时刻之前```limit```条历史轨迹
 * WebSocket模式时, 仅支持```after```模式, 若不传值则```after```的默认值为当前时刻
+* WebSocket模式时, 当有新轨迹数据时会自动推送, 为防止长时间没有轨迹数据导致链接关闭, 客户端可以定期发送文本`ping`以保持链接, 发送间隔应大于1分钟
 
 ## Response
 

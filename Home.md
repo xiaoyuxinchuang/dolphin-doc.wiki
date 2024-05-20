@@ -11,6 +11,7 @@
 * [定位设备对象](Model-%23-DEV-Device)
 * [监控对象](Model-%23-ASSET-Asset)
 * [轨迹对象](Model-%23-Track)
+* [位置对象](Model-%23-Location)
 * [坐标](Model-%23-Coordinate)
 
 # APIs
@@ -32,7 +33,7 @@
 * [删除定位设备](APIs-%23-DEV-Unregister)
 * [分页查询定位设备](APIs-%23-DEV-Qeury)
 * [按ID查询定位设备](APIs-%23-DEV-Get)
-* [按ID获取位设备当前定位信息](APIs-%23-DEV-Coordinate)
+* [按ID获取位设备当前定位信息](APIs-%23-DEV-Location)
 * [按ID获取位设备活动轨迹(支持WebSocket)](APIs-%23-DEV-Track)
 
 ## 监控对象管理
@@ -43,5 +44,5 @@
 * [删除查询监控对象](APIs-%23-ASSET-Delete)
 * [绑定/更换绑定定位设备](APIs-%23-ASSET-BindDevice)
 * [解绑定位设备](APIs-%23-ASSET-UnbindDevice)
-* [按ID获取监控对象当前定位信息](APIs-%23-ASSET-Coordinate)
+* [按ID获取监控对象当前定位信息](APIs-%23-ASSET-Location)
 * [按ID获取监控对象活动轨迹(支持WebSocket)](APIs-%23-ASSET-Track)
