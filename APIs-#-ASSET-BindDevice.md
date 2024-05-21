@@ -3,7 +3,7 @@
 ### URL
 
 ```http
-POST https://api.dolpin.xiaoyunxinchuang.com/asset/bindDevice
+POST https://api.dolphin.xiaoyuxinchuang.com/asset/bindDevice
 ```
 
 ### Body

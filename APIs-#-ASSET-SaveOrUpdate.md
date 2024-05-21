@@ -3,7 +3,7 @@
 ### URL
 
 ```http
-POST https://api.dolpin.xiaoyunxinchuang.com/asset
+POST https://api.dolphin.xiaoyuxinchuang.com/asset
 ```
 
 ### Body

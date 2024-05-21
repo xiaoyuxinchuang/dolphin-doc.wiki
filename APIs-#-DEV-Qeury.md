@@ -3,7 +3,7 @@
 ### URL
 
 ```http
-GET https://api.dolpin.xiaoyunxinchuang.com/device/query?pageNum=0&pageSize=10[&name=北斗&model=A123456]
+GET https://api.dolphin.xiaoyuxinchuang.com/device/query?pageNum=0&pageSize=10[&name=北斗&model=A123456]
 ```
 
 |参数名|类型|说明|是否必填|默认值|

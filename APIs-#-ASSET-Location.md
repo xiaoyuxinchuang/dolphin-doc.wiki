@@ -3,7 +3,7 @@
 ### URL
 
 ```http
-GET https://api.dolpin.xiaoyunxinchuang.com/asset/location?assetId=1
+GET https://api.dolphin.xiaoyuxinchuang.com/asset/location?assetId=1
 ```
 
 |参数名|类型|说明|是否必填|默认值|

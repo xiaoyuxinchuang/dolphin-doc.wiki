@@ -3,7 +3,7 @@
 ### Url
 
 ```http
-POST https://uc.dolpin.xiaoyunxinchuang.com/oauth2/token
+POST https://uc.dolphin.xiaoyuxinchuang.com/oauth2/token
 ```
 
 ### Authorization

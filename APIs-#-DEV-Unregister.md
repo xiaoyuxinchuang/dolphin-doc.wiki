@@ -3,7 +3,7 @@
 ### URL
 
 ```http
-POST https://api.dolpin.xiaoyunxinchuang.com/device/unregister
+POST https://api.dolphin.xiaoyuxinchuang.com/device/unregister
 ```
 
 ### Body

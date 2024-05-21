@@ -3,11 +3,11 @@
 ### URL
 
 ```http
-GET https://api.dolpin.xiaoyunxinchuang.com/asset/track?assetId=1[ &accpetType=GCJ02 ][ &after=1716046604171 | &before=1716046604171 ][ &limit=1000 ]
+GET https://api.dolphin.xiaoyuxinchuang.com/asset/track?assetId=1[ &accpetType=GCJ02 ][ &after=1716046604171 | &before=1716046604171 ][ &limit=1000 ]
 ```
 
 ```
-WS https://api.dolpin.xiaoyunxinchuang.com/ws/asset/track?assetId=1[ &accpetType=GCJ02 ][ &after=1716046604171 ][ &limit=1000 ]
+WS https://api.dolphin.xiaoyuxinchuang.com/ws/asset/track?assetId=1[ &accpetType=GCJ02 ][ &after=1716046604171 ][ &limit=1000 ]
 ```
 
 |参数名|类型|说明|是否必填|默认值|

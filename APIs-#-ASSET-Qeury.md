@@ -3,7 +3,7 @@
 ### URL
 
 ```http
-GET https://api.dolpin.xiaoyunxinchuang.com/asset/query?pageNum=0&pageSize=10[&name=小美&type=person,plane]
+GET https://api.dolphin.xiaoyuxinchuang.com/asset/query?pageNum=0&pageSize=10[&name=小美&type=person,plane]
 ```
 
 |参数名|类型|说明|是否必填|默认值|

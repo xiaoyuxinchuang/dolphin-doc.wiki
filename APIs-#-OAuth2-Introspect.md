@@ -5,7 +5,7 @@
 ### Url
 
 ```http
-POST https://uc.dolpin.xiaoyunxinchuang.com/oauth2/introspect
+POST https://uc.dolphin.xiaoyuxinchuang.com/oauth2/introspect
 ```
 
 ### Authorization
