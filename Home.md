@@ -37,6 +37,11 @@ GET https://example.com/path?access_token=e25a052c-2ac2-44f1-a4a2-4ffa52f54636
 * [获取短信验证码](APIs-%23-UC-SMS-Code-Get)
 * [获取用户权限列表](APIs-%23-UC-Authority-Get)
 
+## 文件服务
+
+* [上传文件](APIs-%23-File-Upload)
+* [下载文件](APIs-%23-File-Download)
+
 ## 定位设备管理
 
 * [新增定位设备](APIs-%23-DEV-Register)
