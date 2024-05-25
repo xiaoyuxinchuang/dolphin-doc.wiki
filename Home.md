@@ -1,6 +1,16 @@
 # Token
 
-系统采用OAuth2.0作为身份验证方式, 首先通过获取Token接口获取Token, Token是一个字符串, 如```e25a052c-2ac2-44f1-a4a2-4ffa52f54636```, 访问其他接口时, 在请求头添加```Authorization:bearer e25a052c-2ac2-44f1-a4a2-4ffa52f54636```
+系统采用OAuth2.0作为身份验证方式, 首先通过获取Token接口获取Token, Token是一个字符串, 如```e25a052c-2ac2-44f1-a4a2-4ffa52f54636```, 访问其他接口时, 在请求头添加
+
+```http
+Authorization: bearer e25a052c-2ac2-44f1-a4a2-4ffa52f54636
+```
+
+GET请求时, 如果不方便使用请求头, 也可使用query参数`access_token`来传递Token, 使用此方式传递Token时无需```bearer```前缀
+
+```url
+GET https://example.com/path?access_token=e25a052c-2ac2-44f1-a4a2-4ffa52f54636
+```
 
 # 国际化
 
