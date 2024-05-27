@@ -15,7 +15,7 @@ application/x-www-form-urlencoded or multipart/form-data
 |参数名|类型|说明|是否必填|默认值|
 |---|---|---|---|---|
 |assetId|number|待更新图标的监控对象ID|是|无|
-|avatarId|number|待更新的图标ID|是|无|
+|avatarId|number|待更新的图标ID, 调用[上传头像](APIs-%23-Avatar-Upload)后获得|是|无|
 
 ## Response
 

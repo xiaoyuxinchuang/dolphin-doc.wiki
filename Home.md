@@ -23,6 +23,7 @@ GET https://example.com/path?access_token=e25a052c-2ac2-44f1-a4a2-4ffa52f54636
 * [轨迹对象](Model-%23-Track)
 * [位置对象](Model-%23-Location)
 * [坐标](Model-%23-Coordinate)
+* [头像](Model-%23-Avatar)
 
 # APIs
 
