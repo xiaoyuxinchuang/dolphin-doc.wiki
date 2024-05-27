@@ -2,7 +2,7 @@
 
 ### URL
 
-```url
+```http
 GET https://api.dolphin.xiaoyuxinchuang.com/avatar/{avatarId}
 ```
 
@@ -12,5 +12,5 @@ GET https://api.dolphin.xiaoyuxinchuang.com/avatar/{avatarId}
 
 ## Response
 
-头像文件
+头像文件, 若文件不存在接口`Response Status`为`404`
  
