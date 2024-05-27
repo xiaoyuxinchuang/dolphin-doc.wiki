@@ -18,6 +18,7 @@ GET https://api.dolphin.xiaoyuxinchuang.com/asset?assetId=1
     "type": "person",
     "name": "小美",
     "deviceId": "1",
+    "avatarId": "1",
     "description": "场内工作人员",
     "fullName": "韩梅梅",
     "gender": "FEMALE",

@@ -9,6 +9,7 @@
     "id": "1",
     "type": "person",
     "name": "小帅",
+    "avatarId": "1",
     "deviceId": "1",
     "description": "备注",
     "tenantId": "1",
@@ -24,6 +25,7 @@
 |id|string|监控对象ID|
 |type|string|监控对象类型|
 |name|string|监控对象名称|
+|avatarId|string|监控对象图标, 为空时前端自行按`type`显示各类型的默认图标|
 |deviceId|string|监控对象绑定的定位设备ID, 如为```null```或无此字段表示尚未绑定定位设备|
 |description|string|监控对象的一些附加说明|
 |tenantId|string|所属租户ID|

@@ -20,6 +20,7 @@ GET https://api.dolphin.xiaoyuxinchuang.com/asset/query?pageNum=0&pageSize=10[&n
             "id": "1",
             "type": "person",
             "name": "小美",
+            "avatarId": "1",
             "deviceId": "1",
             "description": "场内工作人员",
             "fullName": "韩梅梅",

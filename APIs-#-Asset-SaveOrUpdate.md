@@ -13,6 +13,7 @@ POST https://api.dolphin.xiaoyuxinchuang.com/asset
     "id": "1",
     "type": "person",
     "name": "小美",
+    "avatarId": "1",
     "deviceId": "1",
     "description": "场内工作人员",
     "fullName": "韩梅梅",
@@ -21,8 +22,10 @@ POST https://api.dolphin.xiaoyuxinchuang.com/asset
 }
 ```
 * 如希望直接绑定或换绑定位设备, 则直接在```deviceId```传入要绑定的设备ID
+* 如果不传```avatarId```, 则不会变更监控对象图标
 * 如果不传```deviceId```, 则不会变更绑定的定位设备
-* 解绑定位设备请使用[解绑定位设备](APIs-%23-Asset-UnbindDevice)
+* 删除监控对象图标请使用[移除监控对象图标](APIs-%23-Asset-Avatar-Remove)
+* 解绑定位设备请使用[解绑定位设备](APIs-%23-Asset-Device-Unbind)
 * 其他属性参考: [监控对象](Model-%23-Asset)
 
 ## Response
