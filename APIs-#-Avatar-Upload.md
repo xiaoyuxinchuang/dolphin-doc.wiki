@@ -2,7 +2,7 @@
 
 ### URL
 
-```url
+```http
 POST https://api.dolphin.xiaoyuxinchuang.com/avatar[/{avatarId}]
 ```
 
