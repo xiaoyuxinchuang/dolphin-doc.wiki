@@ -39,5 +39,5 @@ GET https://api.dolphin.xiaoyuxinchuang.com/asset/query?pageNum=0&pageSize=10[&n
 }
 ```
 
- 参考: [监控对象](Model-%23-ASSET-Asset)
+ 参考: [监控对象](Model-%23-Asset)
  

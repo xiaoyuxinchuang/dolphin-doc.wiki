@@ -18,8 +18,8 @@ GET https://example.com/path?access_token=e25a052c-2ac2-44f1-a4a2-4ffa52f54636
 
 # 数据模型定义
 
-* [定位设备对象](Model-%23-DEV-Device)
-* [监控对象](Model-%23-ASSET-Asset)
+* [定位设备对象](Model-%23-Device)
+* [监控对象](Model-%23-Asset)
 * [轨迹对象](Model-%23-Track)
 * [位置对象](Model-%23-Location)
 * [坐标](Model-%23-Coordinate)
@@ -42,22 +42,27 @@ GET https://example.com/path?access_token=e25a052c-2ac2-44f1-a4a2-4ffa52f54636
 * [上传文件](APIs-%23-File-Upload)
 * [下载文件](APIs-%23-File-Download)
 
+## 头像
+
+* [上传头像](APIs-%23-Avatar-Upload)
+* [下载头像](APIs-%23-Avatar-Download)
+
 ## 定位设备管理
 
-* [新增定位设备](APIs-%23-DEV-Register)
-* [删除定位设备](APIs-%23-DEV-Unregister)
-* [分页查询定位设备](APIs-%23-DEV-Qeury)
-* [按ID查询定位设备](APIs-%23-DEV-Get)
-* [按ID获取位设备当前定位信息](APIs-%23-DEV-Location)
-* [按ID获取位设备活动轨迹(支持WebSocket)](APIs-%23-DEV-Track)
+* [新增定位设备](APIs-%23-Dev-Register)
+* [删除定位设备](APIs-%23-Dev-Unregister)
+* [分页查询定位设备](APIs-%23-Dev-Qeury)
+* [按ID查询定位设备](APIs-%23-Dev-Get)
+* [按ID获取位设备当前定位信息](APIs-%23-Dev-Location)
+* [按ID获取位设备活动轨迹(支持WebSocket)](APIs-%23-Dev-Track)
 
 ## 监控对象管理
 
-* [新增/修改监控对象(可直接绑定/更换绑定定位设备)](APIs-%23-ASSET-SaveOrUpdate)
-* [分页查询监控对象](APIs-%23-ASSET-Qeury)
-* [按ID查询监控对象](APIs-%23-ASSET-Get)
-* [删除查询监控对象](APIs-%23-ASSET-Delete)
-* [绑定/更换绑定定位设备](APIs-%23-ASSET-BindDevice)
-* [解绑定位设备](APIs-%23-ASSET-UnbindDevice)
-* [按ID获取监控对象当前定位信息](APIs-%23-ASSET-Location)
-* [按ID获取监控对象活动轨迹(支持WebSocket)](APIs-%23-ASSET-Track)
+* [新增/修改监控对象(可直接绑定/更换绑定定位设备)](APIs-%23-Asset-SaveOrUpdate)
+* [分页查询监控对象](APIs-%23-Asset-Qeury)
+* [按ID查询监控对象](APIs-%23-Asset-Get)
+* [删除查询监控对象](APIs-%23-Asset-Delete)
+* [绑定/更换绑定定位设备](APIs-%23-Asset-BindDevice)
+* [解绑定位设备](APIs-%23-Asset-UnbindDevice)
+* [按ID获取监控对象当前定位信息](APIs-%23-Asset-Location)
+* [按ID获取监控对象活动轨迹(支持WebSocket)](APIs-%23-Asset-Track)

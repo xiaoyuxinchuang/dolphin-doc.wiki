@@ -3,12 +3,20 @@
 ### URL
 
 ```http
-GET https://api.dolphin.xiaoyuxinchuang.com/device?deviceId=1
+POST https://api.dolphin.xiaoyuxinchuang.com/device/register
 ```
 
-|参数名|类型|说明|是否必填|默认值|
-|---|---|---|---|---|
-|deviceId|string|定位设备ID|是|无|
+### Body
+
+```json
+{
+    "name": "手持北斗终端",
+    "model": "A123456",
+    "description": "备注",
+}
+```
+
+参考: [定位设备对象](Model-%23-Device)
 
 ## Response
 
@@ -25,4 +33,4 @@ GET https://api.dolphin.xiaoyuxinchuang.com/device?deviceId=1
 }
 ```
 
-参考: [定位设备对象](Model-%23-DEV-Device)
+参考: [定位设备对象](Model-%23-Device)

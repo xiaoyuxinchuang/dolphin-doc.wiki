@@ -27,4 +27,4 @@ application/x-www-form-urlencoded or multipart/form-data
 }
 ```
 
-参考: [定位设备对象](Model-%23-DEV-Device)
+参考: [定位设备对象](Model-%23-Device)
