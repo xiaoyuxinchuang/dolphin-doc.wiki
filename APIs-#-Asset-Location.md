@@ -17,8 +17,8 @@ GET https://api.dolphin.xiaoyuxinchuang.com/asset/location?assetId=1
     "t": 1716046704171,
     "c": "122.23,34.452,12",
     "ct": "GCJ02",
-    "v": 1000,
-    "d": 90000000
+    "v": "0.00",
+    "d": "0.00"
 }
 ```
 
