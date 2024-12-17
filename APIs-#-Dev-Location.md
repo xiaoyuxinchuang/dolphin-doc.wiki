@@ -15,10 +15,10 @@ GET https://api.dolphin.xiaoyuxinchuang.com/device/location?deviceId=1
 ```json
 {
     "t": 1716046704171,
-    "c": "122.23,34.452,12",
+    "c": "122.234567,34.452123,12.001",
     "ct": "GCJ02",
-    "v": "0.00",
-    "d": "0.00"
+    "v": "0.000",
+    "d": "0.000000"
 }
 ```
 
