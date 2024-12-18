@@ -30,4 +30,4 @@ GET https://api.dolphin.xiaoyuxinchuang.com/device?deviceId=1
 }
 ```
 
-参考: [定位设备对象-基础属性](Model-%23-Device#基础属性) ([基础属性](Model-%23-Device#基础属性) + [详情属性](Model-%23-Device#详情属性))
+参考: [定位设备对象-基础属性](Model-%23-Device) ([基础属性](Model-%23-Device#基础属性) + [详情属性](Model-%23-Device#详情属性))
