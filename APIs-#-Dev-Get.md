@@ -22,7 +22,12 @@ GET https://api.dolphin.xiaoyuxinchuang.com/device?deviceId=1
     "createdBy": "user123",
     "lastModifiedBy": "user123",
     "createdDate": 1715861439000,
+    "lastModifiedDate": 1715863016750,
+    "status": {
+        "batteryLevel": 80,
+        "t": 1716203731892
+    }
 }
 ```
 
-参考: [定位设备对象](Model-%23-Device)
+参考: [定位设备对象-基础属性](Model-%23-Device#基础属性) ([基础属性](Model-%23-Device#基础属性) + [详情属性](Model-%23-Device#详情属性))
