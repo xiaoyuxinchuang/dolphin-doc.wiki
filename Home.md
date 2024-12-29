@@ -25,6 +25,7 @@ GET https://example.com/path?access_token=e25a052c-2ac2-44f1-a4a2-4ffa52f54636
 * [位置对象](Model-%23-Location)
 * [坐标](Model-%23-Coordinate)
 * [头像](Model-%23-Avatar)
+* [设备类型](Model-%23-DeviceType)
 
 # APIs
 
@@ -70,3 +71,11 @@ GET https://example.com/path?access_token=e25a052c-2ac2-44f1-a4a2-4ffa52f54636
 * [解绑定位设备](APIs-%23-Asset-Device-Unbind)
 * [按ID获取监控对象当前定位信息](APIs-%23-Asset-Location)
 * [按ID获取监控对象活动轨迹(支持WebSocket)](APIs-%23-Asset-Track)
+
+
+## 设备类型管理
+
+* [新增设备类型](APIs-%23-DevType-Save)
+* [删除设备类型](APIs-%23-DevType-Delete)
+* [列出所有设备类型](APIs-%23-DevType-List)
+* [按ID查询设备类型](APIs-%23-DevType-Get)
