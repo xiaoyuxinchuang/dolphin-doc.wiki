@@ -18,13 +18,15 @@ GET https://api.dolphin.xiaoyuxinchuang.com/device/query?pageNum=0&pageSize=10[&
     "rows": [
         {
             "id": "1",
-            "name": "手持北斗终端",
-            "model": "A123456",
-            "description": "备注",
+            "registryId": "TESTDEV001",
+            "name": "便携式北斗定位终端",
+            "typeId": "1",
+            "description": "测试用, 终端ID: TESTDEV001",
             "tenantId": "1",
-            "createdBy": "user123",
-            "lastModifiedBy": "user123",
-            "createdDate": 1715861439000,
+            "createdBy": "root",
+            "lastModifiedBy": "root",
+            "createdDate": 1735406603833,
+            "lastModifiedDate": 1735406603833
         }
     ],
     "pageNum": 0,

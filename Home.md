@@ -51,8 +51,8 @@ GET https://example.com/path?access_token=e25a052c-2ac2-44f1-a4a2-4ffa52f54636
 
 ## 定位设备管理
 
-* [新增定位设备](APIs-%23-Dev-Register)
-* [删除定位设备](APIs-%23-Dev-Unregister)
+* [新增定位设备](APIs-%23-Dev-Save)
+* [删除定位设备](APIs-%23-Dev-Delete)
 * [分页查询定位设备](APIs-%23-Dev-Qeury)
 * [按ID查询定位设备](APIs-%23-Dev-Get)
 * [按ID获取位设备当前定位信息](APIs-%23-Dev-Location)

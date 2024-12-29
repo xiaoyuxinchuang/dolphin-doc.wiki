@@ -7,29 +7,29 @@
 ```json
 {
     "id": "1",
-    "name": "手持北斗终端",
-    "model": "A123456",
-    "description": "备注",
+    "registryId": "TESTDEV001",
+    "name": "便携式北斗定位终端",
+    "typeId": "1",
+    "description": "测试用, 终端ID: TESTDEV001",
     "tenantId": "1",
-    "createdBy": "user123",
-    "lastModifiedBy": "user123",
-    "createdDate": 1715861439000,
-    "lastModifiedDate": 1715863016750
+    "createdBy": "root",
+    "lastModifiedBy": "root",
+    "createdDate": 1735406603833,
+    "lastModifiedDate": 1735406603833
 }
 ```
 
 |参数名|类型|说明|
 |---|---|---|
 |id|string|设备ID|
+|registryId|string|设备注册码(即JTT808标准中的终端ID, 由终端制造商提供, 用于终端注册)|
 |name|string|设备名称|
-|model|string|设备型号|
+|typeId|string|设备类型ID, 参考[设备类型](Model-%23-DeviceType)|
 |description|string|设备的一些附加说明|
 |tenantId|string|所属租户ID|
 |createdBy|string|创建人|
 |lastModifiedBy|string|最后修改人|
 |createdDate|timestamp(3)|创建时间|
-|lastModifiedDate|timestamp(3)|最后修改时间|
-|status.batteryLevel|timestamp(3)|最后修改时间|
 |lastModifiedDate|timestamp(3)|最后修改时间|
 
 ## 详情属性

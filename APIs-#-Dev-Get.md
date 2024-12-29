@@ -15,14 +15,15 @@ GET https://api.dolphin.xiaoyuxinchuang.com/device?deviceId=1
 ```json
 {
     "id": "1",
-    "name": "手持北斗终端",
-    "model": "A123456",
-    "description": "备注",
+    "registryId": "TESTDEV001",
+    "name": "便携式北斗定位终端",
+    "typeId": "1",
+    "description": "测试用, 终端ID: TESTDEV001",
     "tenantId": "1",
-    "createdBy": "user123",
-    "lastModifiedBy": "user123",
-    "createdDate": 1715861439000,
-    "lastModifiedDate": 1715863016750,
+    "createdBy": "root",
+    "lastModifiedBy": "root",
+    "createdDate": 1735406603833,
+    "lastModifiedDate": 1735406603833,
     "status": {
         "batteryLevel": 80,
         "t": 1716203731892
