@@ -13,6 +13,7 @@ POST https://api.dolphin.xiaoyuxinchuang.com/device
 
 ```json
 {
+    "id": "1",
     "registryId": "TESTDEV001",
     "typeId": 1,
     "name": "便携式北斗定位终端",
@@ -20,7 +21,8 @@ POST https://api.dolphin.xiaoyuxinchuang.com/device
 }
 ```
 
-参考: [定位设备对象](Model-%23-Device)
+* ```id```不传表示新增, 传表示修改
+* 更多信息请参考: [定位设备对象](Model-%23-Device)
 
 ## Response
 

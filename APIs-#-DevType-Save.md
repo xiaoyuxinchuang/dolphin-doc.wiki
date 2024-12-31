@@ -15,7 +15,8 @@ POST https://api.dolphin.xiaoyuxinchuang.com/deviceType
 }
 ```
 
-参考: [设备类型](Model-%23-DeviceType)
+* ```id```不传表示新增, 传表示修改
+* 更多信息请参考: [设备类型](Model-%23-DeviceType)
 
 ## Response
 
