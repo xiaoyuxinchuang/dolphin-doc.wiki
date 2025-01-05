@@ -3,7 +3,7 @@
 ### Url
 
 ```http
-GET https://uc.dolphin.xiaoyuxinchuang.com/user/authority
+GET https://uc.dolphin.feiyustar.com/user/authority
 ```
 
 ## Response

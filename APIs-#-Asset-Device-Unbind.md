@@ -3,7 +3,7 @@
 ### URL
 
 ```http
-POST https://api.dolphin.xiaoyuxinchuang.com/asset/unbindDevice
+POST https://api.dolphin.feiyustar.com/asset/unbindDevice
 ```
 
 ### Body

@@ -3,7 +3,7 @@
 ### URL
 
 ```http
-POST https://api.dolphin.xiaoyuxinchuang.com/file
+POST https://api.dolphin.feiyustar.com/file
 ```
 
 |参数名|类型|说明|是否必填|默认值|

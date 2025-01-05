@@ -3,7 +3,7 @@
 ### URL
 
 ```http
-GET https://api.dolphin.xiaoyuxinchuang.com/device/location?deviceId=1
+GET https://api.dolphin.feiyustar.com/device/location?deviceId=1
 ```
 
 |参数名|类型|说明|是否必填|默认值|

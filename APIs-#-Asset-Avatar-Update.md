@@ -3,7 +3,7 @@
 ### URL
 
 ```http
-POST https://api.dolphin.xiaoyuxinchuang.com/asset/updateAvatar
+POST https://api.dolphin.feiyustar.com/asset/updateAvatar
 ```
 
 ### Body

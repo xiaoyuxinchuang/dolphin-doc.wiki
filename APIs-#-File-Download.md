@@ -3,7 +3,7 @@
 ### URL
 
 ```http
-GET https://api.dolphin.xiaoyuxinchuang.com/file/{fileId}[.{extension}]
+GET https://api.dolphin.feiyustar.com/file/{fileId}[.{extension}]
 ```
 
 |参数名|类型|说明|是否必填|默认值|

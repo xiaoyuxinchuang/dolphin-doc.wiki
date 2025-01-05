@@ -3,7 +3,7 @@
 ### URL
 
 ```http
-POST https://api.dolphin.xiaoyuxinchuang.com/avatar[/{avatarId}]
+POST https://api.dolphin.feiyustar.com/avatar[/{avatarId}]
 ```
 
 |参数名|类型|说明|是否必填|默认值|

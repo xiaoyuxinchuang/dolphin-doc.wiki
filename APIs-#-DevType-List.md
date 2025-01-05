@@ -3,7 +3,7 @@
 ### URL
 
 ```http
-GET https://api.dolphin.xiaoyuxinchuang.com/deviceType/list
+GET https://api.dolphin.feiyustar.com/deviceType/list
 ```
 
 ## Response

@@ -6,7 +6,7 @@
 ### URL
 
 ```http
-POST https://api.dolphin.xiaoyuxinchuang.com/device
+POST https://api.dolphin.feiyustar.com/device
 ```
 
 ### Body
