@@ -17,7 +17,8 @@ POST https://api.dolphin.feiyustar.com/device
     "registryId": "TESTDEV001",
     "typeId": 1,
     "name": "便携式北斗定位终端",
-    "description": "测试用, 终端ID: TESTDEV001"
+    "description": "测试用, 终端ID: TESTDEV001",
+    "allowDuplicateRegistration": false,
 }
 ```
 
@@ -33,6 +34,7 @@ POST https://api.dolphin.feiyustar.com/device
     "name": "便携式北斗定位终端",
     "typeId": "1",
     "description": "测试用, 终端ID: TESTDEV001",
+    "allowDuplicateRegistration": false,
     "tenantId": "1",
     "createdBy": "root",
     "lastModifiedBy": "root",

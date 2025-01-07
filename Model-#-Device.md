@@ -11,6 +11,7 @@
     "name": "便携式北斗定位终端",
     "typeId": "1",
     "description": "测试用, 终端ID: TESTDEV001",
+    "allowDuplicateRegistration": false,
     "tenantId": "1",
     "createdBy": "root",
     "lastModifiedBy": "root",
@@ -26,6 +27,7 @@
 |name|string|设备名称|
 |typeId|string|设备类型ID, 参考[设备类型](Model-%23-DeviceType)|
 |description|string|设备的一些附加说明|
+|allowDuplicateRegistration|boolean|允许终端重复注册|
 |tenantId|string|所属租户ID|
 |createdBy|string|创建人|
 |lastModifiedBy|string|最后修改人|
