@@ -10,6 +10,7 @@
     "registryId": "TESTDEV001",
     "name": "便携式北斗定位终端",
     "typeId": "1",
+    "coordinateType": "WGS84",
     "description": "测试用, 终端ID: TESTDEV001",
     "allowDuplicateRegistration": false,
     "tenantId": "1",
@@ -26,6 +27,7 @@
 |registryId|string|设备注册码(即JTT808标准中的终端ID, 由终端制造商提供, 用于终端注册)|
 |name|string|设备名称|
 |typeId|string|设备类型ID, 参考[设备类型](Model-%23-DeviceType)|
+|coordinateType|enum|该设备上报位置坐标的格式, 参考[坐标-系统支持的大地坐标系类型](Model-%23-Coordinate#系统支持的大地坐标系类型)|
 |description|string|设备的一些附加说明|
 |allowDuplicateRegistration|boolean|允许终端重复注册|
 |tenantId|string|所属租户ID|
