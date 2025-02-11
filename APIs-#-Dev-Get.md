@@ -27,8 +27,10 @@ GET https://api.dolphin.feiyustar.com/device?deviceId=1
     "createdDate": 1735406603833,
     "lastModifiedDate": 1735406603833,
     "status": {
-        "batteryLevel": 80,
-        "t": 1716203731892
+        "t": 1716203731892,
+        "battery": {
+            "batteryLevel": 80
+        }
     }
 }
 ```

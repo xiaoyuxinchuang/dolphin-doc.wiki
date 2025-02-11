@@ -43,8 +43,10 @@
 ```json
 {
     "status": {
-        "batteryLevel": 80,
-        "t": 1716203731892
+        "t": 1716203731892,
+        "battery": {
+            "batteryLevel": 80
+        }
     }
 }
 ```
