@@ -48,6 +48,7 @@
             "batteryLevel": 80
         },
         "connection": {
+            "protocol": "jtt808-2013",
             "status": "ESTABLISHED"
         }
     }

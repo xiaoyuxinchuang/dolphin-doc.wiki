@@ -32,6 +32,7 @@ GET https://api.dolphin.feiyustar.com/device?deviceId=1
             "batteryLevel": 80
         },
         "connection": {
+            "protocol": "jtt808-2013",
             "status": "ESTABLISHED"
         }
     }
