@@ -30,6 +30,9 @@ GET https://api.dolphin.feiyustar.com/device?deviceId=1
         "t": 1716203731892,
         "battery": {
             "batteryLevel": 80
+        },
+        "connection": {
+            "status": "ESTABLISHED"
         }
     }
 }

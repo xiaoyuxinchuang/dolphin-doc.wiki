@@ -38,7 +38,7 @@
 
 ## 详情属性
 
-> 返回值类型为 ```DevideDetails``` 的接口, 在基础属性的基础上增加以下属性
+> 返回值类型为 ```DevideDetails``` 的接口, 在基础属性的基础上增加以下属性, 如果设备详情未返回该属性, 说明该设备从未与平台通讯过
 
 ```json
 {
@@ -46,6 +46,9 @@
         "t": 1716203731892,
         "battery": {
             "batteryLevel": 80
+        },
+        "connection": {
+            "status": "ESTABLISHED"
         }
     }
 }
