@@ -9,7 +9,10 @@ GET https://api.dolphin.feiyustar.com/device/query?pageNum=0&pageSize=10[&name=�
 |参数名|类型|说明|是否必填|默认值|
 |---|---|---|---|---|
 |name|string|定位设备名称, 模糊匹配|否|无|
-|model|string|定位设备型号, 模糊匹配|否|无|
+|deviceId|long[]|定位设备ID, 支持批量, 多个用```,```分隔|否|无|
+|includeDetails|boolean|是否查询设备详情信息|否|false|
+|pageNum|int|页码, 从0开始|是|无|
+|pageSize|int|每页数据量|是|无|
 
 ## Response
 
