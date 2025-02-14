@@ -52,19 +52,19 @@ GET https://example.com/path?access_token=e25a052c-2ac2-44f1-a4a2-4ffa52f54636
 
 ## 定位设备管理
 
-* [新增定位设备](APIs-%23-Dev-Save)
+* [创建定位设备](APIs-%23-Dev-Create)
+* [按ID查询定位设备](APIs-%23-Dev-Get)
 * [删除定位设备](APIs-%23-Dev-Delete)
 * [分页查询定位设备](APIs-%23-Dev-Qeury)
-* [按ID查询定位设备](APIs-%23-Dev-Get)
 * [按ID获取位设备当前定位信息](APIs-%23-Dev-Location)
 * [按ID获取位设备活动轨迹(支持WebSocket)](APIs-%23-Dev-Track)
 
 ## 监控对象管理
 
-* [新增/修改监控对象(可直接绑定/更换绑定定位设备)](APIs-%23-Asset-SaveOrUpdate)
-* [分页查询监控对象](APIs-%23-Asset-Qeury)
+* [创建监控对象](APIs-%23-Asset-Create)
 * [按ID查询监控对象](APIs-%23-Asset-Get)
-* [删除查询监控对象](APIs-%23-Asset-Delete)
+* [删除监控对象](APIs-%23-Asset-Delete)
+* [分页查询监控对象](APIs-%23-Asset-Qeury)
 * [上传/更新监控对象图标](APIs-%23-Asset-Avatar-Update)
 * [移除监控对象图标](APIs-%23-Asset-Avatar-Remove)
 * [绑定/更换绑定定位设备](APIs-%23-Asset-Device-Bind)
@@ -75,7 +75,7 @@ GET https://example.com/path?access_token=e25a052c-2ac2-44f1-a4a2-4ffa52f54636
 
 ## 设备类型管理
 
-* [新增设备类型](APIs-%23-DevType-Save)
+* [创建设备类型](APIs-%23-DevType-Create)
+* [按ID查询设备类型](APIs-%23-DevType-Get)
 * [删除设备类型](APIs-%23-DevType-Delete)
 * [列出所有设备类型](APIs-%23-DevType-List)
-* [按ID查询设备类型](APIs-%23-DevType-Get)
