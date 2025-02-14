@@ -10,12 +10,10 @@ POST https://api.dolphin.feiyustar.com/deviceType
 
 ```json
 {
-    "id": "1",
     "type": "手持终端",
 }
 ```
 
-* ```id```不传表示新增, 传表示修改
 * 更多信息请参考: [设备类型](Model-%23-DeviceType)
 
 ## Response

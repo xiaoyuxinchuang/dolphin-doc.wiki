@@ -54,6 +54,7 @@ GET https://example.com/path?access_token=e25a052c-2ac2-44f1-a4a2-4ffa52f54636
 
 * [创建定位设备](APIs-%23-Dev-Create)
 * [按ID查询定位设备](APIs-%23-Dev-Get)
+* [修改定位设备](APIs-%23-Dev-Update)
 * [删除定位设备](APIs-%23-Dev-Delete)
 * [分页查询定位设备](APIs-%23-Dev-Qeury)
 * [按ID获取位设备当前定位信息](APIs-%23-Dev-Location)
@@ -63,6 +64,7 @@ GET https://example.com/path?access_token=e25a052c-2ac2-44f1-a4a2-4ffa52f54636
 
 * [创建监控对象](APIs-%23-Asset-Create)
 * [按ID查询监控对象](APIs-%23-Asset-Get)
+* [修改监控对象](APIs-%23-Asset-Update)
 * [删除监控对象](APIs-%23-Asset-Delete)
 * [分页查询监控对象](APIs-%23-Asset-Qeury)
 * [上传/更新监控对象图标](APIs-%23-Asset-Avatar-Update)
@@ -77,5 +79,6 @@ GET https://example.com/path?access_token=e25a052c-2ac2-44f1-a4a2-4ffa52f54636
 
 * [创建设备类型](APIs-%23-DevType-Create)
 * [按ID查询设备类型](APIs-%23-DevType-Get)
+* [修改设备类型](APIs-%23-DevType-Update)
 * [删除设备类型](APIs-%23-DevType-Delete)
 * [列出所有设备类型](APIs-%23-DevType-List)

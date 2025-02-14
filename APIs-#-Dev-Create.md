@@ -13,7 +13,6 @@ POST https://api.dolphin.feiyustar.com/device
 
 ```json
 {
-    "id": "1",
     "registryId": "TESTDEV001",
     "typeId": 1,
     "coordinateType": "WGS84",
@@ -23,7 +22,6 @@ POST https://api.dolphin.feiyustar.com/device
 }
 ```
 
-* ```id```不传表示新增, 传表示修改
 * 更多信息请参考: [定位设备对象](Model-%23-Device)
 
 ## Response
