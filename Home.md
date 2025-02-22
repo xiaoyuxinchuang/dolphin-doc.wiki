@@ -31,7 +31,7 @@ GET https://example.com/path?access_token=e25a052c-2ac2-44f1-a4a2-4ffa52f54636
 
 ## OAuth 2.0
 
-* [获取Token(支持一键注册)](APIs-%23-OAuth2-Grant)
+* [获取Token](APIs-%23-OAuth2-Grant)
 * [检查Token](APIs-%23-OAuth2-Introspect)
 
 ## 用户中心
