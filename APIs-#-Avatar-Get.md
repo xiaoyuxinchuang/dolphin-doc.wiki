@@ -12,6 +12,8 @@ GET https://api.dolphin.feiyustar.com/avatar/{avatarId}
 
 ## Response
 
+![avatar file](IDR_PROFILE_AVATAR_33@2x.png)
+
 此请求会直接下载头像文件, 若文件不存在接口`Response Status`为`404`
 
 > 但是, 当请求头的`accept = application/json`时, 会返回与创建头像接口相同的头像数据
