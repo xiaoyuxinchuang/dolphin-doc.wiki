@@ -3,12 +3,11 @@
 ### URL
 
 ```http
-POST https://api.dolphin.feiyustar.com/avatar[/{avatarId}]
+POST https://api.dolphin.feiyustar.com/avatar
 ```
 
 |参数名|类型|说明|是否必填|默认值|
 |---|---|---|---|---|
-|avatarId|string|头像ID, 用于更新已存在的头像, 没有`/{avatarId}`这一节表示新建头像|否|无|
 |file|file|头像文件, 暂时限制不超过256KB|是|无|
 
 ## Response

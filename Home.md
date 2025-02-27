@@ -47,8 +47,10 @@ GET https://example.com/path?access_token=e25a052c-2ac2-44f1-a4a2-4ffa52f54636
 
 ## 头像
 
-* [上传头像](APIs-%23-Avatar-Upload)
-* [下载头像](APIs-%23-Avatar-Download)
+* [创建头像](APIs-%23-Avatar-Create)
+* [下载头像](APIs-%23-Avatar-Get)
+* [更新头像](APIs-%23-Avatar-Update)
+* [删除头像](APIs-%23-Avatar-Delete)
 
 ## 定位设备管理
 
