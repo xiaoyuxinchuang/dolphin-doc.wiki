@@ -12,7 +12,7 @@ GET https://api.dolphin.feiyustar.com/avatar/{avatarId}
 
 ## Response
 
-![avatar file](IDR_PROFILE_AVATAR_33@2x.png)
+<img src="IDR_PROFILE_AVATAR_33@2x.png" alt="avatar file" width="48" height="48">
 
 此请求会直接下载头像文件, 若文件不存在接口`Response Status`为`404`
 
