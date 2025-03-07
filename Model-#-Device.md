@@ -13,6 +13,9 @@
     "coordinateType": "WGS84",
     "description": "测试用, 终端ID: TESTDEV001",
     "allowDuplicateRegistration": false,
+    "allowRegisterByMobile": false,
+    "allowAnonymousRequest": false,
+    "pingWithPositionRequest": false,
     "tenantId": "1",
     "createdBy": "root",
     "lastModifiedBy": "root",
@@ -30,6 +33,9 @@
 |coordinateType|enum|该设备上报位置坐标的格式, 参考[坐标-系统支持的大地坐标系类型](Model-%23-Coordinate#系统支持的大地坐标系类型)|
 |description|string|设备的一些附加说明|
 |allowDuplicateRegistration|boolean|允许终端重复注册|
+|allowRegisterByMobile|boolean|允许终端通过手机号注册|
+|allowAnonymousRequest|boolean|允许终端匿名报文(必需开启允许终端通过手机号注册)|
+|pingWithPositionRequest|boolean|允许设备不发送Ping请求, 而是通过位置上报请求更新心跳数据|
 |tenantId|string|所属租户ID|
 |createdBy|string|创建人|
 |lastModifiedBy|string|最后修改人|
