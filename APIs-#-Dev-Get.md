@@ -21,7 +21,7 @@ GET https://api.dolphin.feiyustar.com/device?deviceId=1
     "coordinateType": "WGS84",
     "description": "测试用, 终端ID: TESTDEV001",
     "allowDuplicateRegistration": false,
-    "allowRegisterByMobile": false,
+    "allowRegisterByPhoneNumber": false,
     "allowAnonymousRequest": false,
     "pingWithPositionRequest": false,
     "tenantId": "1",

@@ -19,7 +19,7 @@ POST https://api.dolphin.feiyustar.com/device
     "name": "便携式北斗定位终端",
     "description": "测试用, 终端ID: TESTDEV001",
     "allowDuplicateRegistration": false,
-    "allowRegisterByMobile": false,
+    "allowRegisterByPhoneNumber": false,
     "allowAnonymousRequest": false,
     "pingWithPositionRequest": false
 }
@@ -38,7 +38,7 @@ POST https://api.dolphin.feiyustar.com/device
     "coordinateType": "WGS84",
     "description": "测试用, 终端ID: TESTDEV001",
     "allowDuplicateRegistration": false,
-    "allowRegisterByMobile": false,
+    "allowRegisterByPhoneNumber": false,
     "allowAnonymousRequest": false,
     "pingWithPositionRequest": false,
     "tenantId": "1",

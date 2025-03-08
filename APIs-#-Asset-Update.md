@@ -18,7 +18,7 @@ PUT https://api.dolphin.feiyustar.com/asset
     "description": "场内工作人员",
     "fullName": "韩梅梅",
     "gender": "FEMALE",
-    "mobile": "18812345678"
+    "phone": "18812345678"
 }
 ```
 * 如希望直接绑定或换绑定位设备, 则直接在```deviceId```传入要绑定的设备ID
@@ -39,7 +39,7 @@ PUT https://api.dolphin.feiyustar.com/asset
     "description": "场内工作人员",
     "fullName": "韩梅梅",
     "gender": "FEMALE",
-    "mobile": "18812345678",
+    "phone": "18812345678",
     "tenantId": "1",
     "createdBy": "user123",
     "lastModifiedBy": "user123",

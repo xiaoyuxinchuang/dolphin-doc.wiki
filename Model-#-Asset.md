@@ -41,7 +41,7 @@
     "type": "person",
     "fullName": "韩梅梅",
     "gender": "FEMALE",
-    "mobile": "18812345678"
+    "phone": "18812345678"
 }
 ```
 
@@ -49,7 +49,7 @@
 |---|---|---|
 |fullName|string|姓名|
 |gender|enum|性别, ```MALE```, ```FEMALE```, ```NAN```|
-|mobile|string|手机号|
+|phone|string|手机号|
 
 ## 固定翼飞机
 

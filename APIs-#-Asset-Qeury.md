@@ -25,7 +25,7 @@ GET https://api.dolphin.feiyustar.com/asset/query?pageNum=0&pageSize=10[&name=�
             "description": "场内工作人员",
             "fullName": "韩梅梅",
             "gender": "FEMALE",
-            "mobile": "18812345678",
+            "phone": "18812345678",
             "deviceId": "1",
             "tenantId": "1",
             "createdBy": "user123",
