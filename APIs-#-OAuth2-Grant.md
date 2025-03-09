@@ -54,7 +54,7 @@ application/x-www-form-urlencoded or multipart/form-data
 |---|---|---|
 |access_token|string|用于调用业务接口的```AccessToken```|
 |token_type|enum|```AccessToken```类型, 调用业务接口时作为```Authorization```头的前缀, 例如上面```Response```示例在请求业务接口时应传递 ```Authorization: Bearer 3aebdf85-27fb-4455-80d5-009626b6d6b0```|
-|access_token|string|用于续期的```RefreshToken```|
+|refresh_token|string|用于续期的```RefreshToken```|
 |expires_in|int|```AccessToken```的有效期, 单位: 秒|
 |scope|string|```AccessToken```的权限范围, 多个用空格分隔, 如果申请Token时没有传入```scope```参数, 则响应中也不会有此属性|
 
