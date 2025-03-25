@@ -59,7 +59,7 @@ GET https://example.com/path?access_token=e25a052c-2ac2-44f1-a4a2-4ffa52f54636
 * [按ID查询定位设备](APIs-%23-Dev-Get)
 * [修改定位设备](APIs-%23-Dev-Update)
 * [删除定位设备](APIs-%23-Dev-Delete)
-* [分页查询定位设备](APIs-%23-Dev-Qeury)
+* [分页查询定位设备](APIs-%23-Dev-List)
 * [按ID获取位设备当前定位信息](APIs-%23-Dev-Location)
 * [按ID获取位设备活动轨迹(支持WebSocket)](APIs-%23-Dev-Track)
 
@@ -69,7 +69,7 @@ GET https://example.com/path?access_token=e25a052c-2ac2-44f1-a4a2-4ffa52f54636
 * [按ID查询监控对象](APIs-%23-Asset-Get)
 * [修改监控对象](APIs-%23-Asset-Update)
 * [删除监控对象](APIs-%23-Asset-Delete)
-* [分页查询监控对象](APIs-%23-Asset-Qeury)
+* [分页查询监控对象](APIs-%23-Asset-List)
 * [上传/更新监控对象图标](APIs-%23-Asset-Avatar-Update)
 * [移除监控对象图标](APIs-%23-Asset-Avatar-Remove)
 * [绑定/更换绑定定位设备](APIs-%23-Asset-Device-Bind)
@@ -92,4 +92,4 @@ GET https://example.com/path?access_token=e25a052c-2ac2-44f1-a4a2-4ffa52f54636
 * [按ID查询地理围栏](APIs-%23-Geofence-Get)
 * [修改地理围栏](APIs-%23-Geofence-Update)
 * [删除地理围栏](APIs-%23-Geofence-Delete)
-* [分页查询地理围栏](APIs-%23-Geofence-Qeury)
+* [分页查询地理围栏](APIs-%23-Geofence-List)
