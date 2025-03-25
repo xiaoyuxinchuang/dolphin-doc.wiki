@@ -26,7 +26,7 @@
 |name|string|名称|
 |description|string|描述|
 |type|enum|地理围栏类型,参考[围栏类型表](#围栏类型表)|
-|description|string|描述|
+|vertices|string[]|地理围栏的顶点坐标, 仅支持WGS84坐标系|
 |tenantId|string|所属租户ID|
 |createdBy|string|创建人|
 |lastModifiedBy|string|最后修改人|
