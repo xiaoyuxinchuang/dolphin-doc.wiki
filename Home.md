@@ -26,6 +26,7 @@ GET https://example.com/path?access_token=e25a052c-2ac2-44f1-a4a2-4ffa52f54636
 * [坐标](Model-%23-Coordinate)
 * [头像](Model-%23-Avatar)
 * [设备类型](Model-%23-DeviceType)
+* [地理围栏对象](Model-%23-Geofence)
 
 # APIs
 
@@ -84,3 +85,11 @@ GET https://example.com/path?access_token=e25a052c-2ac2-44f1-a4a2-4ffa52f54636
 * [修改设备类型](APIs-%23-DevType-Update)
 * [删除设备类型](APIs-%23-DevType-Delete)
 * [列出所有设备类型](APIs-%23-DevType-List)
+
+## 地理围栏
+
+* [创建地理围栏](APIs-%23-Geofence-Create)
+* [按ID查询地理围栏](APIs-%23-Geofence-Get)
+* [修改地理围栏](APIs-%23-Geofence-Update)
+* [删除地理围栏](APIs-%23-Geofence-Delete)
+* [分页查询地理围栏](APIs-%23-Geofence-Qeury)
