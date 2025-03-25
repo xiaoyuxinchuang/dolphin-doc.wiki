@@ -10,8 +10,6 @@ DELETE https://api.dolphin.feiyustar.com/geofence?geofenceId=1
 |---|---|---|---|---|
 |geofenceId|string|地理围栏ID|是|无|
 
-* 更多信息请参考: [地理围栏对象](Model-%23-Geofence)
-
 ## Response
 
 无
